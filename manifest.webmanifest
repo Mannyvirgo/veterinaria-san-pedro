@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Veterinaria San Pedro",
+  "short_name": "San Pedro",
+  "description": "Veterinary patient records",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#20174d",
+  "icons": [
+    {
+      "src": "./vsp-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./vsp-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
